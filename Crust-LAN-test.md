@@ -6,8 +6,8 @@ List of machines (8 linux / 2 OS X / 2 Windows) to be used in the Crust Local Ne
 
 |Machine|IP Address|OS|crust install Path|User|
 |:------:|:-------:|:-------:|:------:|:------:|:------:|
-|`CI-ROSS`|`192.168.1.76`|`Ubuntu 15.04` |`/home/user/MaidSafe-Testing/crust_example/crust`|`user`|
-|`CI-Ubuntu`|`192.168.1.69`|`Ubuntu 14.10`|`/home/maidsafe/MaidSafe-Testing/crust_example/crust`|`maidsafe`|
+|`CI-ROSS`|`192.168.1.76`|`Ubuntu 15.04` |`$home/MaidSafe-Testing/crust_example/crust`|`user`|
+|`CI-Ubuntu`|`192.168.1.69`|`Ubuntu 14.10`|`$home/MaidSafe-Testing/crust_example/crust`|`maidsafe`|
 |`vault0`|`192.168.1.114`|`Ubuntu 14.10`|`/home/jenkins/crust_example/crust`|`Jenkins`|
 |`benbox`|`192.168.1.115`|`Ubuntu 14.04` |`/home/jenkins/crust_example/crust`|`Jenkins`|
 |`QA1`|`192.168.1.66`|`Ubuntu 14.10` |`/home/jenkins/crust_example/crust`|`Jenkins`|
